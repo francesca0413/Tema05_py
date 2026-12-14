@@ -11,7 +11,7 @@ class BankAccount:
             raise ValueError("Starting balance cannot be negative")
         self.owner = owner
         self._balance = balance
-        self._history = []  # (operation, amount, balance)
+        self._history = []  
 
     @property
     def balance(self):
@@ -46,10 +46,10 @@ class BankAccount:
 
 if __name__ == "__main__":
     account = BankAccount("Ana", 100)
-    print(account)                # Ana: 100.00 RON
-    print(account.deposit(50))    # 150
-    print(account.withdraw(30))   # 120
-    print(account.balance)        # 120
+    print(account)                
+    print(account.deposit(50))    
+    print(account.withdraw(30))   
+    print(account.balance)        
 
     try:
         account.withdraw(500)
